@@ -1,0 +1,18 @@
+[
+    {
+        "nombre": "Pisco Sour",
+        "precio": 25
+    },
+    {
+        "nombre": "Chilcano",
+        "precio": 22
+    },
+    {
+        "nombre": "Cerveza Pilsen",
+        "precio": 12
+    },
+    {
+        "nombre": "Four Loko",
+        "precio": 12
+    }
+]

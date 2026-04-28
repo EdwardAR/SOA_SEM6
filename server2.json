@@ -1,0 +1,46 @@
+[
+    {
+        "subtotal": 0,
+        "igv": 0,
+        "total": 0,
+        "fecha": "2026-04-28T02:41:21.689Z",
+        "items": [
+            {
+                "nombre": "21 en SOA",
+                "precio": 0
+            }
+        ]
+    },
+    {
+        "subtotal": 47.5,
+        "igv": 8.55,
+        "total": 56.05,
+        "fecha": "2026-04-28T02:44:08.349Z",
+        "items": [
+            {
+                "nombre": "Lomo Saltado",
+                "precio": 35.5
+            },
+            {
+                "nombre": "Cerveza Pilsen",
+                "precio": 12
+            }
+        ]
+    },
+    {
+        "subtotal": 12,
+        "igv": 2.16,
+        "total": 14.16,
+        "fecha": "2026-04-28T02:55:35.745Z",
+        "items": [
+            {
+                "nombre": "21 en SOA",
+                "precio": 0
+            },
+            {
+                "nombre": "Four Loko",
+                "precio": 12
+            }
+        ]
+    }
+]
